@@ -1,9 +1,4 @@
-﻿var m = new Mascota("Misu");
-m.Saludar();
-
-
-class Mascota(string nombre)
-{
-    public void Saludar() =>
-        Console.WriteLine($"Miau, soy {nombre}");
-}
+﻿Console.WriteLine("00");
+var gatoM0 = new Mascota("Misu", 3);
+gatoM0.Presentarse();
+Console.WriteLine(new Saludo().Decir("Ana"));
