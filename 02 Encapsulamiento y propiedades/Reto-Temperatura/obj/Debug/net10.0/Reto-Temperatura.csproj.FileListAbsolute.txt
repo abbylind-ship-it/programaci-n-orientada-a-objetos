@@ -1,0 +1,15 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\bin\Debug\net10.0\Reto-Temperatura.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\bin\Debug\net10.0\Reto-Temperatura.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\bin\Debug\net10.0\Reto-Temperatura.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\bin\Debug\net10.0\Reto-Temperatura.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\bin\Debug\net10.0\Reto-Temperatura.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\Reto-Temperatura.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\Reto-Temperatura.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\Reto-Temperatura.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\Reto-Temperatura.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\Reto-Temperatura.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\refint\Reto-Temperatura.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\Reto-Temperatura.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\Reto-Temperatura.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\ref\Reto-Temperatura.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Temperatura\obj\Debug\net10.0\Reto-Temperatura.sourcelink.json

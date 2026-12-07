@@ -1,0 +1,15 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\bin\Debug\net10.0\Reto-Perro.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\bin\Debug\net10.0\Reto-Perro.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\bin\Debug\net10.0\Reto-Perro.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\bin\Debug\net10.0\Reto-Perro.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\bin\Debug\net10.0\Reto-Perro.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\Reto-Perro.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\Reto-Perro.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\Reto-Perro.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\Reto-Perro.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\Reto-Perro.sourcelink.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\Reto-Perro.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\refint\Reto-Perro.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\Reto-Perro.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\Reto-Perro.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Perro\obj\Debug\net10.0\ref\Reto-Perro.dll

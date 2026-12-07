@@ -1,0 +1,30 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\refint\Reto-Rectangulo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\ref\Reto-Rectangulo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.sourcelink.json
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.exe
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.deps.json
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.runtimeconfig.json
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.dll
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\bin\Debug\net10.0\Reto-Rectangulo.pdb
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.AssemblyInfoInputs.cache
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.AssemblyInfo.cs
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.csproj.CoreCompileInputs.cache
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.sourcelink.json
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.dll
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\refint\Reto-Rectangulo.dll
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.pdb
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\Reto-Rectangulo.genruntimeconfig.cache
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\01 Clases y Objetos\Reto-Rectangulo\obj\Debug\net10.0\ref\Reto-Rectangulo.dll

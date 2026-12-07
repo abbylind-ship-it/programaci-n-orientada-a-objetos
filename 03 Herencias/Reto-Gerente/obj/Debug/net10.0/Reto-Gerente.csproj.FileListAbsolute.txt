@@ -1,0 +1,15 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\bin\Debug\net10.0\Reto-Gerente.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\bin\Debug\net10.0\Reto-Gerente.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\bin\Debug\net10.0\Reto-Gerente.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\bin\Debug\net10.0\Reto-Gerente.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\bin\Debug\net10.0\Reto-Gerente.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\Reto-Gerente.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\Reto-Gerente.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\Reto-Gerente.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\Reto-Gerente.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\Reto-Gerente.sourcelink.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\Reto-Gerente.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\refint\Reto-Gerente.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\Reto-Gerente.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\Reto-Gerente.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Reto-Gerente\obj\Debug\net10.0\ref\Reto-Gerente.dll

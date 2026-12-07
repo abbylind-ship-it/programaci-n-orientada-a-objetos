@@ -1,0 +1,15 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\bin\Debug\net10.0\Reto-Clonar.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\bin\Debug\net10.0\Reto-Clonar.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\bin\Debug\net10.0\Reto-Clonar.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\bin\Debug\net10.0\Reto-Clonar.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\bin\Debug\net10.0\Reto-Clonar.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\Reto-Clonar.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\Reto-Clonar.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\Reto-Clonar.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\Reto-Clonar.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\Reto-Clonar.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\refint\Reto-Clonar.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\Reto-Clonar.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\Reto-Clonar.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\ref\Reto-Clonar.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Reto-Clonar\obj\Debug\net10.0\Reto-Clonar.sourcelink.json

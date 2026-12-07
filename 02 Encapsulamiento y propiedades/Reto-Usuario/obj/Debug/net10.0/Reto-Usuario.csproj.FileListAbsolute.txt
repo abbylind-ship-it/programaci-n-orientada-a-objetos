@@ -1,0 +1,15 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\bin\Debug\net10.0\Reto-Usuario.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\bin\Debug\net10.0\Reto-Usuario.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\bin\Debug\net10.0\Reto-Usuario.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\bin\Debug\net10.0\Reto-Usuario.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\bin\Debug\net10.0\Reto-Usuario.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\Reto-Usuario.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\Reto-Usuario.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\Reto-Usuario.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\Reto-Usuario.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\Reto-Usuario.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\refint\Reto-Usuario.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\Reto-Usuario.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\Reto-Usuario.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\ref\Reto-Usuario.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Reto-Usuario\obj\Debug\net10.0\Reto-Usuario.sourcelink.json

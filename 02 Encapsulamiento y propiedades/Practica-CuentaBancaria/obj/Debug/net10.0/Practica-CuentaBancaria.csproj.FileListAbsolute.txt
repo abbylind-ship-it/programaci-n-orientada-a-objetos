@@ -1,0 +1,15 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\bin\Debug\net10.0\Practica-CuentaBancaria.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\bin\Debug\net10.0\Practica-CuentaBancaria.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\bin\Debug\net10.0\Practica-CuentaBancaria.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\bin\Debug\net10.0\Practica-CuentaBancaria.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\bin\Debug\net10.0\Practica-CuentaBancaria.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\Practica-CuentaBancaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\Practica-CuentaBancaria.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\Practica-CuentaBancaria.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\Practica-CuentaBancaria.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\Practica-CuentaBancaria.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\refint\Practica-CuentaBancaria.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\Practica-CuentaBancaria.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\Practica-CuentaBancaria.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\ref\Practica-CuentaBancaria.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\02-Encapsulamiento\Practica-CuentaBancaria\obj\Debug\net10.0\Practica-CuentaBancaria.sourcelink.json

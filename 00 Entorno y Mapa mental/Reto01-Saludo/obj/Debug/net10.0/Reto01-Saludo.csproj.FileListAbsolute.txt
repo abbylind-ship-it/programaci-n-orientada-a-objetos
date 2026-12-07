@@ -1,0 +1,29 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\refint\Reto01-Saludo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\ref\Reto01-Saludo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\bin\Debug\net10.0\Reto01-Saludo.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\refint\Reto01-Saludo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\ref\Reto01-Saludo.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Reto01-Saludo\obj\Debug\net10.0\Reto01-Saludo.sourcelink.json

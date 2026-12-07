@@ -1,0 +1,15 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\bin\Debug\net10.0\Practica-Libro.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\bin\Debug\net10.0\Practica-Libro.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\bin\Debug\net10.0\Practica-Libro.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\bin\Debug\net10.0\Practica-Libro.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\bin\Debug\net10.0\Practica-Libro.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\Practica-Libro.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\Practica-Libro.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\Practica-Libro.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\Practica-Libro.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\Practica-Libro.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\refint\Practica-Libro.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\Practica-Libro.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\Practica-Libro.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\ref\Practica-Libro.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\01-ClasesYObjetos\Practica-Libro\obj\Debug\net10.0\Practica-Libro.sourcelink.json

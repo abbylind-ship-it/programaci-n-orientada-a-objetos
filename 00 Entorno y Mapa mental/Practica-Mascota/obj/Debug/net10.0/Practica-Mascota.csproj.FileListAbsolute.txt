@@ -1,0 +1,44 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\refint\Practica-Mascota.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp\00-Entorno\Practica-Mascota\obj\Debug\net10.0\ref\Practica-Mascota.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.sourcelink.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\refint\Practica-Mascota.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\00-Entorno\Practica-Mascota\obj\Debug\net10.0\ref\Practica-Mascota.dll
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.exe
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.deps.json
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.runtimeconfig.json
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.dll
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\bin\Debug\net10.0\Practica-Mascota.pdb
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.AssemblyInfoInputs.cache
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.AssemblyInfo.cs
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.csproj.CoreCompileInputs.cache
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.sourcelink.json
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.dll
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\refint\Practica-Mascota.dll
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.pdb
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\Practica-Mascota.genruntimeconfig.cache
+C:\Users\hsbb0\Documents\Prácticas para mi novia .p\programaci-n-orientada-a-objetos\MiApp\00 Entorno y Mapa mental\Practica-Mascota\obj\Debug\net10.0\ref\Practica-Mascota.dll

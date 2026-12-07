@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Reto-Temperatura/1.0.0": {
+        "runtime": {
+          "Reto-Temperatura.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Reto-Temperatura/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

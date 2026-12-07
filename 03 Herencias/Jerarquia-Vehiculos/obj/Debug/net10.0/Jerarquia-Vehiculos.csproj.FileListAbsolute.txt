@@ -1,0 +1,15 @@
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\bin\Debug\net10.0\Jerarquia-Vehiculos.exe
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\bin\Debug\net10.0\Jerarquia-Vehiculos.deps.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\bin\Debug\net10.0\Jerarquia-Vehiculos.runtimeconfig.json
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\bin\Debug\net10.0\Jerarquia-Vehiculos.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\bin\Debug\net10.0\Jerarquia-Vehiculos.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\Jerarquia-Vehiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\Jerarquia-Vehiculos.AssemblyInfoInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\Jerarquia-Vehiculos.AssemblyInfo.cs
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\Jerarquia-Vehiculos.csproj.CoreCompileInputs.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\Jerarquia-Vehiculos.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\refint\Jerarquia-Vehiculos.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\Jerarquia-Vehiculos.pdb
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\Jerarquia-Vehiculos.genruntimeconfig.cache
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\ref\Jerarquia-Vehiculos.dll
+C:\TRIMESTRE 4 SERGIO MUÑOZ\POO-CSharp Pt.1\03-Herencia\Jerarquia-Vehiculos\obj\Debug\net10.0\Jerarquia-Vehiculos.sourcelink.json
